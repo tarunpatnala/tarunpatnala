@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 337" width="480" height="337" role="img" aria-label="Tarun Patnala. Senior Software Engineer (AI) at Commonwealth Bank in Sydney, Australia. In software since 2016.">
+<style>
+text{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;white-space:pre}
+.n{font-size:19px;font-weight:700;fill:#f0f0f0}.p{fill:#7a7a7a}.c{fill:#c8c8c8}.k{fill:#a6a6a6}.d{fill:#444}.v{fill:#ececec}
+.l{animation:show .25s ease-out both}
+@keyframes show{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.l{animation:none}}
+</style>
+<rect width="480" height="337" fill="#000"/>
+<text class="l" style="animation-delay:0.20s" x="22" y="33"><tspan class="p">$ </tspan><tspan class="c">whoami</tspan></text>
+<text class="l n" style="animation-delay:0.65s" x="22" y="59">Tarun Patnala</text>
+<text class="l" style="animation-delay:1.05s" x="22" y="89"><tspan class="p">$ </tspan><tspan class="c">cat about.txt</tspan></text>
+<text class="l" style="animation-delay:1.50s" x="22" y="110"><tspan class="k">Role</tspan><tspan class="d"> ..........</tspan></text><text class="l v" style="animation-delay:1.50s" x="152" y="110">Senior Software Engineer (AI)</text>
+<text class="l" style="animation-delay:1.64s" x="22" y="131"><tspan class="k">Company</tspan><tspan class="d"> .......</tspan></text><text class="l v" style="animation-delay:1.64s" x="152" y="131">Commonwealth Bank</text>
+<text class="l" style="animation-delay:1.78s" x="22" y="152"><tspan class="k">Based in</tspan><tspan class="d"> ......</tspan></text><text class="l v" style="animation-delay:1.78s" x="152" y="152">Sydney, Australia</text>
+<text class="l" style="animation-delay:1.92s" x="22" y="173"><tspan class="k">In software</tspan><tspan class="d"> ...</tspan></text><text class="l v" style="animation-delay:1.92s" x="152" y="173">since 2016</text>
+<text class="l" style="animation-delay:2.06s" x="22" y="194"><tspan class="k">AI</tspan><tspan class="d"> ............</tspan></text><text class="l v" style="animation-delay:2.06s" x="152" y="194">Azure OpenAI, AWS Bedrock, RAG, MCP</text>
+<text class="l" style="animation-delay:2.20s" x="22" y="215"><tspan class="k">Code</tspan><tspan class="d"> ..........</tspan></text><text class="l v" style="animation-delay:2.20s" x="152" y="215">Python, Java, TypeScript, SQL</text>
+<text class="l" style="animation-delay:2.34s" x="22" y="236"><tspan class="k">Testing</tspan><tspan class="d"> .......</tspan></text><text class="l v" style="animation-delay:2.34s" x="152" y="236">PyTest, Playwright, Selenium, Locust</text>
+<text class="l" style="animation-delay:2.48s" x="22" y="257"><tspan class="k">Platforms</tspan><tspan class="d"> .....</tspan></text><text class="l v" style="animation-delay:2.48s" x="152" y="257">Genesys, Dynamics 365, AWS, Azure</text>
+<text class="l" style="animation-delay:2.62s" x="22" y="278"><tspan class="k">Latest award</tspan><tspan class="d"> ..</tspan></text><text class="l v" style="animation-delay:2.62s" x="152" y="278">AI Trailblazer, December 2026</text>
+<text class="l" style="animation-delay:2.76s" x="22" y="299"><tspan class="k">Outside work</tspan><tspan class="d"> ..</tspan></text><text class="l v" style="animation-delay:2.76s" x="152" y="299">Charvi Foundation, weekly meals</text>
+<text class="l" style="animation-delay:2.90s" x="22" y="320"><tspan class="k"></tspan><tspan class="d"> </tspan></text><text class="l v" style="animation-delay:2.90s" x="152" y="320">to orphans</text>
+</svg>
