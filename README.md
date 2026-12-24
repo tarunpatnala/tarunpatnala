@@ -1,6 +1,5 @@
 <p align="center">
-  <a href="https://tarunpatnala.github.io/"><img src="tarun.gif" width="340" align="top" alt="Portrait of Tarun Patnala made from the falling letters of his first name"></a>
-  <a href="https://tarunpatnala.github.io/"><img src="card.svg" width="480" align="top" alt="Terminal card: Tarun Patnala, Senior Software Engineer (AI) at Commonwealth Bank in Sydney, in software since 2016. AI: Azure OpenAI, AWS Bedrock, RAG, MCP. Code: Python, Java, TypeScript, SQL."></a>
+  <a href="https://tarunpatnala.github.io/"><img src="card.svg" width="600" alt="Terminal card: Tarun Patnala, Senior Software Engineer (AI) at Commonwealth Bank in Sydney, in software since 2016. AI: Azure OpenAI, AWS Bedrock, RAG, MCP. Code: Python, Java, TypeScript, SQL."></a>
 </p>
 
 <h3 align="center">I build assistants customers can talk to</h3>
