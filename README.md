@@ -52,6 +52,16 @@ $ git log career
 </details>
 
 <details>
+<summary><b>Certifications</b></summary>
+
+- [**Agentic AI Certified Foundations Associate**](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=975F60C793E242BC334304E67D54FC0AABB275E894A48CBEF176F213142636D3). Oracle, December 2026
+- [**Agents Course**](https://huggingface.co/learn/agents-course). Hugging Face, 2025
+- [**SQL, Advanced**](https://www.hackerrank.com/certificates/76087cf6dfcf). HackerRank, 2022
+- **ISTQB Foundation Level**, 2021
+
+</details>
+
+<details>
 <summary><b>Tools I use</b></summary>
 
 - **AI:** Azure OpenAI, AWS Bedrock, Azure AI Speech, Copilot Studio, RAG, MCP, model evaluation
