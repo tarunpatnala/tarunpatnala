@@ -54,8 +54,11 @@ $ git log career
 <details>
 <summary><b>Certifications</b></summary>
 
+- [**AWS Certified AI Practitioner**](https://www.credly.com/badges/a0aa68f6-1c8c-45e3-841b-0979bed02426/public_url). Amazon Web Services, December 2026
 - [**Agentic AI Certified Foundations Associate**](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=975F60C793E242BC334304E67D54FC0AABB275E894A48CBEF176F213142636D3). Oracle, December 2026
-- [**Agents Course**](https://huggingface.co/learn/agents-course). Hugging Face, 2025
+- [**Agents Course**](https://huggingface.co/datasets/agents-course/final-certificates/blob/main/certificates/tarunpatnala/2025-06-29.png). Hugging Face, June 2025
+- [**AI Agents Fundamentals**](https://huggingface.co/datasets/agents-course/certificates/blob/main/certificates/tarunpatnala/2025-06-29.png). Hugging Face, June 2025
+- [**SI Associate**](https://learn.mongodb.com/c/w1-lUrTyTpuTPRq-au25xg). MongoDB, March 2025
 - [**SQL, Advanced**](https://www.hackerrank.com/certificates/76087cf6dfcf). HackerRank, 2022
 - **ISTQB Foundation Level**, 2021
 
@@ -65,8 +68,9 @@ $ git log career
 <summary><b>Tools I use</b></summary>
 
 - **AI:** Azure OpenAI, AWS Bedrock, Azure AI Speech, Copilot Studio, RAG, MCP, model evaluation
+- **AI agents:** LangChain, LangGraph, LlamaIndex, smolagents, OpenAI Agents SDK
 - **Code:** Python, Java, TypeScript, SQL, GitHub Actions
 - **Testing:** PyTest, Selenium, Playwright, Locust, JMeter
-- **Platforms:** Genesys, Dynamics 365, AWS, Azure
+- **Platforms:** Genesys, Dynamics 365, AWS, Azure, MongoDB
 
 </details>
